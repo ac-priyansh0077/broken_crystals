@@ -5,7 +5,7 @@
     "@rails/ujs": "^6.0.0",
     "normalize-scss": "^7.0.1",
     "turbolinks": "^5.2.0",
-    "@babel/compat-data": "^7.9.0"
+    "@babel/compat-data": "^7.29.7"
   },
   "scripts": {
     "heroku-postbuild": "yarn prod",
